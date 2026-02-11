@@ -1,0 +1,7 @@
+{
+  "name": "UD Group - DD Report System",
+  "description": "Interactive due diligence report generator for UD GROUP DOMINICANA S.R.L. based on Dominican Republic Law 155-17 and sector-specific regulations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
